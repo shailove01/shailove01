@@ -11,7 +11,9 @@ An interview-practice platform with candidate, faculty, institution, and platfor
 - API built with **FastAPI** and **PostgreSQL**
 - Includes interview practice, candidate progress tracking, faculty mentoring, and institution workspaces
 - Deployed backend and signed desktop release workflow
+- 
 [AURA Website](shailove-aura.tech)
+
 [View AURA on GitHub](https://github.com/shailove01/AURA---Adaptive-Unified-Resume-Driven-Assessment)
 
 ### AI Hiring System
